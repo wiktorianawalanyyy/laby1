@@ -1,1 +1,2 @@
-pierwsz linijka 
+pierwsz linijka
+druga linijka 
