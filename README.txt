@@ -1,0 +1,1 @@
+pierwsz linijka 
